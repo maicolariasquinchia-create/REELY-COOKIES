@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF3DD">
+  <meta name="description" content="Personaliza y pide las mejores cookies rellenas de Reely Cookies & Cakes.">
+  <title>Reely Cookies & Cakes</title>
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="header" id="inicio">
+    <div class="header__inner container">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <img src="img/logo.png" alt="Reely Cookies & Cakes" class="brand__logo">
+        <span class="brand__tagline">Really good cookies</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Navegación principal">
+        <a href="#inicio" class="nav__link active">Inicio</a>
+        <a href="#personaliza" class="nav__link">Personaliza tu galleta</a>
+        <a href="#contacto" class="nav__link">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección principal destacada -->
+    <section class="hero">
+      <div class="hero__decoration hero__decoration--left" aria-hidden="true"></div>
+      <div class="hero__decoration hero__decoration--right" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <p class="eyebrow">Repostería artesanal</p>
+          <h1>Personaliza tu Cookie Perfecta</h1>
+          <p class="hero__subtitle">Combina tamaño, relleno y toppings para crear una experiencia única.</p>
+          <a class="button button--primary" href="#personaliza">Comienza tu pedido <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero__art" aria-label="Galleta artesanal de Reely">
+          <div class="hero__halo"></div>
+          <img src="img/cookie-grande.png" alt="Cookie rellena artesanal" class="hero__cookie">
+        </div>
+      </div>
+    </section>
+
+    <!-- Configurador principal -->
+    <section class="builder section" id="personaliza">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Crea la tuya</p>
+          <h2>Arma tu galleta</h2>
+        </div>
+
+        <div class="builder-card">
+          <!-- 1. Tamaño -->
+          <fieldset class="option-section">
+            <legend><span>1</span> Elige el tamaño</legend>
+            <div class="size-grid">
+              <label class="size-card selectable-card" data-option="size" data-value="Grande">
+                <input type="radio" name="size" value="Grande" checked>
+                <span class="check-mark">✓</span>
+                <img src="img/cookie-grande.png" alt="" class="size-card__image size-card__image--large">
+                <strong>Galleta Grande</strong>
+                <span class="price">$12.000</span>
+              </label>
+              <label class="size-card selectable-card" data-option="size" data-value="Pequeña">
+                <input type="radio" name="size" value="Pequeña">
+                <span class="check-mark">✓</span>
+                <img src="img/cookie-pequena.png" alt="" class="size-card__image size-card__image--small">
+                <strong>Galleta Pequeña</strong>
+                <span class="price">$8.000</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- 2. Relleno -->
+          <fieldset class="option-section">
+            <legend><span>2</span> Elige el relleno</legend>
+            <div class="option-grid filling-grid">
+              <label class="option-card selectable-card" data-option="filling" data-value="Arequipe">
+                <input type="radio" name="filling" value="Arequipe" checked>
+                <span class="option-card__icon">🍯</span>
+                <span class="option-card__text"><strong>Arequipe</strong><small>Cremoso y tradicional</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+              <label class="option-card selectable-card" data-option="filling" data-value="Cheesecake">
+                <input type="radio" name="filling" value="Cheesecake">
+                <span class="option-card__icon">🍰</span>
+                <span class="option-card__text"><strong>Cheesecake</strong><small>Sabor suave y delicado</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+              <label class="option-card selectable-card" data-option="filling" data-value="Crema de Maní">
+                <input type="radio" name="filling" value="Crema de Maní">
+                <span class="option-card__icon">🥜</span>
+                <span class="option-card__text"><strong>Crema de Maní</strong><small>Intenso y tostado</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+              <label class="option-card selectable-card" data-option="filling" data-value="Milo">
+                <input type="radio" name="filling" value="Milo">
+                <span class="option-card__icon">🍫</span>
+                <span class="option-card__text"><strong>Milo</strong><small>Chocolate maltoso</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+              <label class="option-card selectable-card" data-option="filling" data-value="Nutella">
+                <input type="radio" name="filling" value="Nutella">
+                <span class="option-card__icon">🌰</span>
+                <span class="option-card__text"><strong>Nutella</strong><small>Avellana irresistible</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+              <label class="option-card selectable-card" data-option="filling" data-value="Pistacho">
+                <input type="radio" name="filling" value="Pistacho">
+                <span class="option-card__icon">🌿</span>
+                <span class="option-card__text"><strong>Pistacho</strong><small>Exótico y gourmet</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- 3. Topping -->
+          <fieldset class="option-section">
+            <legend><span>3</span> Elige el topping</legend>
+            <div class="option-grid topping-grid">
+              <label class="option-card selectable-card" data-option="topping" data-value="Almendra">
+                <input type="radio" name="topping" value="Almendra" checked>
+                <span class="option-card__icon">🌰</span>
+                <span class="option-card__text"><strong>Almendra</strong><small>Crujiente natural</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+              <label class="option-card selectable-card" data-option="topping" data-value="Chocolate Blanco">
+                <input type="radio" name="topping" value="Chocolate Blanco">
+                <span class="option-card__icon">🤍</span>
+                <span class="option-card__text"><strong>Chocolate Blanco</strong><small>Dulce y suave</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+              <label class="option-card selectable-card" data-option="topping" data-value="Chocolate Negro">
+                <input type="radio" name="topping" value="Chocolate Negro">
+                <span class="option-card__icon">🍫</span>
+                <span class="option-card__text"><strong>Chocolate Negro</strong><small>Intenso y clásico</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+              <label class="option-card selectable-card" data-option="topping" data-value="Galleta Milo">
+                <input type="radio" name="topping" value="Galleta Milo">
+                <span class="option-card__icon">🍪</span>
+                <span class="option-card__text"><strong>Galleta Milo</strong><small>Extra chocolatoso</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+              <label class="option-card selectable-card" data-option="topping" data-value="Galleta Oreo">
+                <input type="radio" name="topping" value="Galleta Oreo">
+                <span class="option-card__icon">🖤</span>
+                <span class="option-card__text"><strong>Galleta Oreo</strong><small>Favorita de todos</small></span>
+                <span class="check-mark">✓</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- 4. Cantidad -->
+          <fieldset class="option-section quantity-section">
+            <legend><span>4</span> Cantidad</legend>
+            <div class="quantity-control" aria-label="Selector de cantidad">
+              <button type="button" id="decreaseQuantity" aria-label="Disminuir cantidad">−</button>
+              <output id="quantity" aria-live="polite">1</output>
+              <button type="button" id="increaseQuantity" aria-label="Aumentar cantidad">＋</button>
+            </div>
+          </fieldset>
+        </div>
+
+        <!-- Resumen visual y pedido -->
+        <div class="order-summary">
+          <div class="cookie-preview">
+            <div class="cookie-preview__glow"></div>
+            <img id="previewImage" src="img/cookie-grande.png" alt="Vista previa de tu galleta">
+            <div class="cookie-preview__topping" id="previewTopping" aria-hidden="true">🌰</div>
+            <span class="cookie-preview__label">Tu creación Reely</span>
+          </div>
+
+          <div class="summary-panel">
+            <p class="eyebrow">Resumen</p>
+            <h3>Tu galleta perfecta</h3>
+            <dl class="summary-list">
+              <div><dt>Tamaño</dt><dd id="summarySize">Grande</dd></div>
+              <div><dt>Relleno</dt><dd id="summaryFilling">Arequipe</dd></div>
+              <div><dt>Topping</dt><dd id="summaryTopping">Almendra</dd></div>
+              <div><dt>Cantidad</dt><dd id="summaryQuantity">1</dd></div>
+              <div><dt>Precio Unitario</dt><dd id="unitPrice">$12.000</dd></div>
+              <div class="summary-list__subtotal"><dt>Subtotal</dt><dd id="subtotal">$12.000</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <button class="button button--secondary add-cookie" id="addCookie" type="button">
+          <span aria-hidden="true">➕</span> Agregar galleta
+        </button>
+
+        <!-- Carrito -->
+        <section class="cart" aria-labelledby="cartTitle">
+          <div class="cart__heading">
+            <div>
+              <p class="eyebrow">Tu selección</p>
+              <h2 id="cartTitle">Mis Galletas</h2>
+            </div>
+            <span class="cart__count" id="cartCount">0 galletas</span>
+          </div>
+          <div id="cartList" class="cart-list">
+            <div class="empty-cart">
+              <span>🍪</span>
+              <p>Aún no has agregado galletas.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Total y compra -->
+        <div class="checkout-card">
+          <div>
+            <p>TOTAL DEL PEDIDO</p>
+            <strong id="grandTotal">$0</strong>
+          </div>
+          <a id="whatsappButton" class="whatsapp-button" href="#" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">◉</span> Comprar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="footer" id="contacto">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="img/logo.png" alt="Reely" class="footer__logo">
+        <p>Cookies &amp; Cakes</p>
+      </div>
+      <div class="footer__contact">
+        <a href="https://wa.me/573053920158" target="_blank" rel="noopener noreferrer">WhatsApp: +57 305 392 0158</a>
+        <a href="https://www.instagram.com/reely.bakery" target="_blank" rel="noopener noreferrer">Instagram: @reely.bakery</a>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2026 Reely Cookies &amp; Cakes</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
