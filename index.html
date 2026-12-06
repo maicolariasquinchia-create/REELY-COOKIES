@@ -40,6 +40,7 @@
           <h1>Personaliza tu Cookie Perfecta</h1>
           <p class="hero__subtitle">Combina tamaño, relleno y toppings para crear una experiencia única.</p>
           <a class="button button--primary" href="#personaliza">Comienza tu pedido <span aria-hidden="true">→</span></a>
+          <div class="hero__pattern" aria-hidden="true"></div>
         </div>
         <div class="hero__art" aria-label="Galleta artesanal de Reely">
           <div class="hero__halo"></div>
@@ -79,7 +80,7 @@
           </fieldset>
 
           <!-- 2. Relleno -->
-          <fieldset class="option-section">
+          <fieldset class="option-section filling-section">
             <legend><span>2</span> Elige el relleno</legend>
             <div class="option-grid filling-grid">
               <label class="option-card selectable-card" data-option="filling" data-value="Arequipe">
@@ -161,10 +162,13 @@
           <!-- 4. Cantidad -->
           <fieldset class="option-section quantity-section">
             <legend><span>4</span> Cantidad</legend>
-            <div class="quantity-control" aria-label="Selector de cantidad">
-              <button type="button" id="decreaseQuantity" aria-label="Disminuir cantidad">−</button>
-              <output id="quantity" aria-live="polite">1</output>
-              <button type="button" id="increaseQuantity" aria-label="Aumentar cantidad">＋</button>
+            <div class="quantity-tools">
+              <div class="quantity-control" aria-label="Selector de cantidad">
+                <button type="button" id="decreaseQuantity" aria-label="Disminuir cantidad">−</button>
+                <output id="quantity" aria-live="polite">1</output>
+                <button type="button" id="increaseQuantity" aria-label="Aumentar cantidad">＋</button>
+              </div>
+              <div class="quantity-cookies" id="quantityCookies" aria-hidden="true"></div>
             </div>
           </fieldset>
         </div>
@@ -193,14 +197,14 @@
         </div>
 
         <button class="button button--secondary add-cookie" id="addCookie" type="button">
-          <span aria-hidden="true">➕</span> Agregar galleta
+          <span aria-hidden="true">➕</span> Agregar galleta a tu pedido
         </button>
 
         <!-- Carrito -->
         <section class="cart" aria-labelledby="cartTitle">
           <div class="cart__heading">
             <div>
-              <p class="eyebrow">Tu selección</p>
+              <p class="eyebrow">Pedido</p>
               <h2 id="cartTitle">Mis Galletas</h2>
             </div>
             <span class="cart__count" id="cartCount">0 galletas</span>
@@ -231,7 +235,7 @@
   <footer class="footer" id="contacto">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <img src="img/logo.png" alt="Reely" class="footer__logo">
+        <img src="img/logo-wpp-instagram.png" alt="Reely en WhatsApp e Instagram" class="footer__logo">
         <p>Cookies &amp; Cakes</p>
       </div>
       <div class="footer__contact">
@@ -239,7 +243,10 @@
         <a href="https://www.instagram.com/reely.bakery" target="_blank" rel="noopener noreferrer">Instagram: @reely.bakery</a>
       </div>
     </div>
-    <div class="footer__bottom">© 2026 Reely Cookies  Create by daya &amp; Cakes</div>
+    <div class="footer__bottom">
+      <span>© 2026 Reely Cookies &amp; Cakes</span>
+      <a href="https://www.behance.net/daya_arias" target="_blank" rel="noopener noreferrer">Created by Daya</a>
+    </div>
   </footer>
 
   <script src="js/app.js"></script>

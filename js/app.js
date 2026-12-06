@@ -55,6 +55,22 @@ function updatePreview() {
   document.querySelector("#summaryQuantity").textContent = quantity;
   document.querySelector("#unitPrice").textContent = formatPrice(unitPrice);
   document.querySelector("#subtotal").textContent = formatPrice(subtotal);
+  renderQuantityCookies();
+}
+
+function renderQuantityCookies() {
+  const preview = document.querySelector("#quantityCookies");
+  const cookies = document.createDocumentFragment();
+
+  for (let index = 0; index < quantity; index += 1) {
+    const cookie = document.createElement("img");
+    cookie.src = "img/cookie-pequena.png";
+    cookie.alt = "";
+    cookie.draggable = false;
+    cookies.append(cookie);
+  }
+
+  preview.replaceChildren(cookies);
 }
 
 function resetConfigurator() {
